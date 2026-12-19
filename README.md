@@ -42,8 +42,8 @@ A partir da estrutura base das aulas, foram aplicadas **duas evoluções**:
 2. Clone este repositório e **abra o terminal exatamente na pasta raiz do projeto** *(se aberto em outro diretório, o Hermes não encontrará `AGENTS.md`, `agent/` e `skills/`)*:
 
 ```bash
-git clone https://github.com/cassimene28/<nome-do-repositorio>.git
-cd <nome-do-repositorio>
+git clone https://github.com/cassimene28/dio-agent-appsec-specialist.git
+cd dio-agent-appsec-specialist
 hermes
 ```
 
